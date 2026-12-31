@@ -1,0 +1,4 @@
+name,category,cost_price,sale_price,stock,reorder_level
+Sample Biscuit,Grocery,22.50,30,120,20
+"Sample Juice, 1L",Beverages,95,120,48,12
+Sample Detergent 500g,Household,85,110,36,10
